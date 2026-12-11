@@ -83,10 +83,6 @@ public class Config
     public List<LobbyLocationType> LobbyLocation { get; set; } =
     [
         LobbyLocationType.Tower1,
-        LobbyLocationType.Tower2,
-        LobbyLocationType.Tower3,
-        LobbyLocationType.Tower4,
-        LobbyLocationType.Tower5,
         LobbyLocationType.Intercom,
         LobbyLocationType.Gr18,
         LobbyLocationType.Scp173
