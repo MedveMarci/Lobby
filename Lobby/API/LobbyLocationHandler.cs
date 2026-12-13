@@ -17,7 +17,7 @@ public static class LobbyLocationHandler
                 LobbyLocationType.Tower1,
                 new CustomRoomLocationData
                 {
-                    RoomNameType = nameof(RoomName.Outside), OffsetX = 162.893f, OffsetY = 20f,
+                    RoomNameType = nameof(RoomName.SzExterior), OffsetX = 162.893f, OffsetY = 20f,
                     OffsetZ = -13.430f, RotationX = 0, RotationY = 270, RotationZ = 0
                 }
             },
@@ -25,7 +25,7 @@ public static class LobbyLocationHandler
                 LobbyLocationType.Tower2,
                 new CustomRoomLocationData
                 {
-                    RoomNameType = nameof(RoomName.Outside), OffsetX = 108.03f, OffsetY = 15f, OffsetZ = -13.71f,
+                    RoomNameType = nameof(RoomName.SzExterior), OffsetX = 108.03f, OffsetY = 15f, OffsetZ = -13.71f,
                     RotationX = 0, RotationY = 90, RotationZ = 0
                 }
             },
@@ -33,7 +33,7 @@ public static class LobbyLocationHandler
                 LobbyLocationType.Tower3,
                 new CustomRoomLocationData
                 {
-                    RoomNameType = nameof(RoomName.Outside), OffsetX = 39.12f, OffsetY = 15f, OffsetZ = -32f,
+                    RoomNameType = nameof(RoomName.SzExterior), OffsetX = 39.12f, OffsetY = 15f, OffsetZ = -32f,
                     RotationX = 0, RotationY = 270, RotationZ = 0
                 }
             },
@@ -41,7 +41,7 @@ public static class LobbyLocationHandler
                 LobbyLocationType.Tower4,
                 new CustomRoomLocationData
                 {
-                    RoomNameType = nameof(RoomName.Outside), OffsetX = -15.854f, OffsetY = 15f,
+                    RoomNameType = nameof(RoomName.SzExterior), OffsetX = -15.854f, OffsetY = 15f,
                     OffsetZ = -31.543f, RotationX = 0, RotationY = 90, RotationZ = 0
                 }
             },
@@ -49,7 +49,7 @@ public static class LobbyLocationHandler
                 LobbyLocationType.Tower5,
                 new CustomRoomLocationData
                 {
-                    RoomNameType = nameof(RoomName.Outside), OffsetX = 130.43f, OffsetY = -5.6f, OffsetZ = 21f,
+                    RoomNameType = nameof(RoomName.SzExterior), OffsetX = 130.43f, OffsetY = -5.6f, OffsetZ = 21f,
                     RotationX = 0, RotationY = 180, RotationZ = 0
                 }
             },
