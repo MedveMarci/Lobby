@@ -6,6 +6,7 @@ using CustomPlayerEffects;
 using GameCore;
 using LabApi.Events.Arguments.PlayerEvents;
 using LabApi.Events.Handlers;
+using LabApi.Features.Enums;
 using LabApi.Features.Wrappers;
 using Lobby.API;
 using Lobby.ApiFeatures;
@@ -118,7 +119,8 @@ public class EventsHandler
                 Timing.CallDelayed(0.1f, () =>
                 {
                     player.IsGodModeEnabled = false;
-                    if (Lobby.Singleton.Config.EnableMovementBoost) player.DisableEffect<MovementBoost>();
+                    if (Lobby.Singleton.Config.EnableMovementBoost && Lobby.Singleton.Config.EnsureMovementBoostRemovedOnRoundStart)
+                        player.DisableEffect<MovementBoost>();
                 });
             }
 
@@ -277,10 +279,11 @@ public class EventsHandler
                         Lobby.Singleton.Config.SecondsLeftText.Replace("{seconds}", networkTimer.ToString())); break;
             }
 
-            _text = Player.Count == 1
-                ? _text.Replace("{players}", $"{Player.Count} " + Lobby.Singleton.Config.PlayerJoinText)
-                : _text.Replace("{players}", $"{Player.Count} " + Lobby.Singleton.Config.PlayersJoinText);
-            LogManager.Debug($"Player placeholder replaced, current player count: {Player.Count}");
+            int count = Player.GetAll(PlayerSearchFlags.AuthenticatedPlayers).Count();
+            _text = count == 1
+                ? _text.Replace("{players}", $"{count} " + Lobby.Singleton.Config.PlayerJoinText)
+                : _text.Replace("{players}", $"{count} " + Lobby.Singleton.Config.PlayersJoinText);
+            LogManager.Debug($"Player placeholder replaced, current player count: {count}");
 
             var hex = $"{_r:X2}{_g:X2}{_b:X2}";
             _text = _text.Replace("<rainbow>", $"<color=#{hex}>");
